@@ -1,4 +1,5 @@
 
+
   <h1>LyriGlow</h1>
   <p><b>A sleek, click-through transparent desktop lyrics & dark-room edge-glow overlay for Windows 10/11.</b></p>
   <p>
