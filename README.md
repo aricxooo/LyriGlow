@@ -1,5 +1,4 @@
-<div align="center">
-  <img src="assets/app_icon.png" alt="LyriGlow Icon" width="128" height="128" />
+
   <h1>LyriGlow</h1>
   <p><b>A sleek, click-through transparent desktop lyrics & dark-room edge-glow overlay for Windows 10/11.</b></p>
   <p>
