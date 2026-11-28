@@ -16,7 +16,7 @@
 
 - **Multi-Player Auto-Detection:** Reads your active Windows media session automatically (SMTC) and switches seamlessly between Spotify, YouTube Music, browsers, Apple Music, Tidal, Deezer, Amazon Music, Media Player, VLC, foobar2000, MusicBee, and AIMP.
 - **High-Precision Lyrics Sync:** Fast `120ms` timeline sampling with RTT correction, live play/pause tracking, exact duration matching, and support for enhanced word-level timestamps.
-- **True Click-Through Transparent Overlay:** Floats always-on-top over any app, game, or browser while letting mouse clicks pass right through — automatically unlocking the bottom-right control menu and top-right drag/window bar on hover.
+- **True Click-Through Transparent Overlay:** Floats always-on-top over any app, game, or browser while letting mouse clicks pass right through automatically unlocking the bottom-right control menu and top-right drag/window bar on hover.
 - **Lumn Edge Glow (`0.25x` – `15x`):** Animated neon perimeter light bloom tuned for dark rooms, synced dynamically to the current album cover or 11 handcrafted color presets.
 - **30 Visual Styles:** Constellation, Spiderweb, Galaxy Spiral, Orbit Ring, DNA Helix, Lightning ZigZag, Pendulum Arc, Rain Cascade, Spotify Card, Frosted Glass, Cinema Credits, Vertical Rail, Right Editorial, Split Focus, Minimal Zen, Neon Karaoke, Laser Sweep, Laser Underline, Pill Badge, Typewriter, Terminal Code, Wave Orbit, Heartbeat Pulse, Center Pop, Echo Ghost, 3D Vortex, Starfield Warp, Solar System, Subtitle Bar, and Top Floating Bar.
 - **Persistent Preferences:** Automatically remembers your background mode, Lumn glow state, speed, color theme, and lyric style.
