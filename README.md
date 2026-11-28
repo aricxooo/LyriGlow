@@ -3,7 +3,7 @@
   <h1>LyriGlow</h1>
   <p><b>A sleek, click-through transparent desktop lyrics & dark-room edge-glow overlay for Windows 10/11.</b></p>
   <p>
-    Works automatically with <b>Spotify</b>, <b>YouTube Music</b> (Web/Desktop), <b>Apple Music</b>, <b>Tidal</b>, <b>Chrome / Edge / Brave / Firefox</b>, <b>VLC</b>, and Windows Media Player — no API keys or logins required.
+    Works automatically with <b>Spotify</b>, <b>YouTube Music</b> (Web/Desktop), <b>Apple Music</b>, <b>Tidal</b>, <b>Chrome / Edge / Brave / Firefox</b>, <b>VLC</b>, and Windows Media Player ~ no API keys or logins required.
   </p>
   <p>
     <a href="../../releases/latest"><b>Download Latest Release (LyriGlow.exe)</b></a>
