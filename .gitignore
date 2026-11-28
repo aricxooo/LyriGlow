@@ -1,0 +1,29 @@
+# Keep source, build scripts, and binaries local-only (distribute LyriGlow.exe via GitHub Releases)
+*.py
+*.bat
+*.txt
+*.ico
+*.spec
+build/
+dist/
+*.egg-info/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local user logs & personal config
+*.log
+.lyriglow*
+.constellation_lyrics*
+
+# OS & editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
