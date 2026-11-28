@@ -192,16 +192,6 @@ This is the recommended option for most users. Python is not required.
 5.  LyriGlow will detect the track and display its synchronized lyrics
     automatically.
 
-### Option 2: Run from Source
-
-To run LyriGlow from source, Python 3.10 or later is required.
-
-``` bash
-git clone https://github.com/YOUR_USERNAME/LyriGlow.git
-cd LyriGlow
-pip install -r requirements.txt
-python lyriglow.py
-```
 ## Troubleshooting
 
 | Issue                                  | Suggested Solution                                                                                                      |
